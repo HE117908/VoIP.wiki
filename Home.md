@@ -15,7 +15,13 @@
 
 
 * reload le service après chaque modification pour les enregistrer et les appliquer
+
+accéder à la console asterisk:
 > `asterisk -vvvvvvr`
 
 Dans la console asterisk
   > `core reload`
+
+* Pour vérifier les utilisateurs connecter et la configuration, tapper dans la console asterisk
+
+> `sip show peers`
