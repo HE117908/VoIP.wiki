@@ -18,4 +18,4 @@
 > `asterisk -vvvvvvr`
 
 Dans la console asterisk
-> `core reload`
+  > `core reload`
